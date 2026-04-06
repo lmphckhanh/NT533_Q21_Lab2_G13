@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            //lblTitle = new Label();
             L_Name = new Label();
             L_Pass = new Label();
             TB_Name = new TextBox();
@@ -36,7 +35,6 @@
             B_Login = new Button();
             SuspendLayout();
             // 
-         
             // L_Name
             // 
             L_Name.AutoSize = true;
@@ -70,6 +68,7 @@
             TB_Pass.Font = new Font("Segoe UI", 15F);
             TB_Pass.Location = new Point(295, 205);
             TB_Pass.Name = "TB_Pass";
+            TB_Pass.PasswordChar = '*';
             TB_Pass.Size = new Size(353, 41);
             TB_Pass.TabIndex = 4;
             // 
@@ -81,6 +80,7 @@
             B_Login.TabIndex = 5;
             B_Login.Text = "Đăng nhập";
             B_Login.UseVisualStyleBackColor = true;
+            B_Login.Click += B_Login_Click_1;
             // 
             // Login
             // 
@@ -92,7 +92,6 @@
             Controls.Add(TB_Name);
             Controls.Add(L_Pass);
             Controls.Add(L_Name);
-           
             Name = "Login";
             Text = "Form1";
             ResumeLayout(false);
